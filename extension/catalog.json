@@ -1,0 +1,2755 @@
+{
+  "capturedAt": "2026-12-08",
+  "sources": [
+    {
+      "url": "https://www.dlsite.com/home/",
+      "ok": true,
+      "count": 162
+    },
+    {
+      "url": "https://www.dlsite.com/maniax/",
+      "ok": true,
+      "count": 213
+    },
+    {
+      "url": "https://www.dlsite.com/girls/",
+      "ok": true,
+      "count": 156
+    },
+    {
+      "url": "https://www.dlsite.com/garumani/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "url": "https://www.dlsite.com/soft/",
+      "ok": true,
+      "count": 62
+    },
+    {
+      "url": "https://www.dlsite.com/pro/",
+      "ok": true,
+      "count": 92
+    },
+    {
+      "url": "https://www.dlsite.com/books/",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "url": "https://www.dlsite.com/comic/",
+      "ok": false,
+      "error": "未识别分类或响应非成功"
+    },
+    {
+      "url": "https://www.dlsite.com/bl/",
+      "ok": true,
+      "count": 166
+    },
+    {
+      "url": "https://www.dlsite.com/tl/",
+      "ok": false,
+      "error": "未识别分类或响应非成功"
+    },
+    {
+      "url": "https://www.dlsite.com/app/",
+      "ok": true,
+      "count": 59
+    },
+    {
+      "url": "https://www.dlsite.com/ai/",
+      "ok": true,
+      "count": 112
+    }
+  ],
+  "entries": [
+    {
+      "kind": "type",
+      "code": "SOU",
+      "label": "ボイス・ASMR",
+      "category": "audio",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "type",
+      "code": "PZL",
+      "label": "パズル",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "type",
+      "code": "ICG",
+      "label": "CG・イラスト",
+      "category": "illust",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "type",
+      "code": "MUS",
+      "label": "音楽作品",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "type",
+      "code": "MNG",
+      "label": "マンガ",
+      "category": "comic",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "type",
+      "code": "ET3",
+      "label": "その他",
+      "category": "etc",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "type",
+      "code": "NRE",
+      "label": "ノベル",
+      "category": "novel",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "type",
+      "code": "SLN",
+      "label": "シミュレーション",
+      "category": "game",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "type",
+      "code": "ACN",
+      "label": "アクション",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "type",
+      "code": "RPG",
+      "label": "ロールプレイング",
+      "category": "game",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "type",
+      "code": "MOV",
+      "label": "動画",
+      "category": "movie",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "type",
+      "code": "STG",
+      "label": "シューティング",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "type",
+      "code": "DNV",
+      "label": "デジタルノベル",
+      "category": "game",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "type",
+      "code": "ADV",
+      "label": "アドベンチャー",
+      "category": "game",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "053",
+      "label": "健全",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "064",
+      "label": "フェチ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "288",
+      "label": "主従",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "281",
+      "label": "同級生/同僚",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "316",
+      "label": "ヤンデレ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "031",
+      "label": "同居",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "442",
+      "label": "耳かき (2)",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "144",
+      "label": "言葉責め",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "497",
+      "label": "ASMR (7)",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "513",
+      "label": "VTuber",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "056",
+      "label": "癒し",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "496",
+      "label": "バイノーラル/ダミヘ (3)",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "639",
+      "label": "睡眠導入",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "503",
+      "label": "ささやき",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "638",
+      "label": "耳ふー",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "659",
+      "label": "マッサージ",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "055",
+      "label": "感動",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "222",
+      "label": "幼なじみ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "636",
+      "label": "添い寝",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "512",
+      "label": "東方Project",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "214",
+      "label": "義妹",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "004",
+      "label": "ラブラブ/あまあま",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "182",
+      "label": "巨乳/爆乳",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "285",
+      "label": "先輩/後輩",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "032",
+      "label": "純愛",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "637",
+      "label": "キス",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "660",
+      "label": "ダウナー",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "077",
+      "label": "水着",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "078",
+      "label": "メイド",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "013",
+      "label": "ほのぼの",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "008",
+      "label": "日常/生活",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "158",
+      "label": "百合",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "455",
+      "label": "ラブコメ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "296",
+      "label": "シリーズもの",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "051",
+      "label": "萌え",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "007",
+      "label": "コメディ",
+      "category": "",
+      "source": "https://www.dlsite.com/soft/"
+    },
+    {
+      "kind": "genre",
+      "code": "001",
+      "label": "学校/学園",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "197",
+      "label": "ボクっ娘",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "220",
+      "label": "お姉さん",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "400",
+      "label": "学生",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "662",
+      "label": "人外",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "065",
+      "label": "おっぱい",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "415",
+      "label": "ギャル",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "314",
+      "label": "トランス/暗示ボイス",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "209",
+      "label": "年上",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "074",
+      "label": "制服",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "015",
+      "label": "シリアス",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "438",
+      "label": "同棲",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "254",
+      "label": "ロボット/アンドロイド",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "454",
+      "label": "動物/ペット",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "014",
+      "label": "恋人同士",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "206",
+      "label": "少女",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "207",
+      "label": "つるぺた",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "019",
+      "label": "ホラー",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "079",
+      "label": "ナース",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "096",
+      "label": "シスター",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "500",
+      "label": "耳舐め",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "570",
+      "label": "画集",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "563",
+      "label": "イラスト集",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "210",
+      "label": "少年",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "211",
+      "label": "ショタ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "241",
+      "label": "魔法使い/魔女",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "016",
+      "label": "ファンタジー",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "005",
+      "label": "ギャグ",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "433",
+      "label": "逆転無し",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "425",
+      "label": "アラブ",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "539",
+      "label": "体格差",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "037",
+      "label": "ボーイズラブ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "012",
+      "label": "格闘",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "020",
+      "label": "キャットファイト",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "011",
+      "label": "スポーツ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "313",
+      "label": "リョナ",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "061",
+      "label": "鬱",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "432",
+      "label": "女主人公",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "242",
+      "label": "お嬢様",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "452",
+      "label": "青年コミック",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "028",
+      "label": "歳の差",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "200",
+      "label": "人体改造",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "515",
+      "label": "総集編",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "233",
+      "label": "戦士",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "269",
+      "label": "変身ヒロイン (428)",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "093",
+      "label": "ラバー",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "502",
+      "label": "男主人公",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "212",
+      "label": "妹",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "217",
+      "label": "義姉",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "224",
+      "label": "保健医",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "240",
+      "label": "魔法少女",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "146",
+      "label": "拘束",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "102",
+      "label": "ストッキング",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "183",
+      "label": "貧乳/微乳",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "173",
+      "label": "ポニーテール",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "245",
+      "label": "性転換(TS) (2139)",
+      "category": "",
+      "source": "https://www.dlsite.com/books/"
+    },
+    {
+      "kind": "genre",
+      "code": "205",
+      "label": "狂気",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "063",
+      "label": "お尻/ヒップ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "050",
+      "label": "チラリズム",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "010",
+      "label": "SF",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "508",
+      "label": "TRPG",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "507",
+      "label": "技術書",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "176",
+      "label": "獣耳",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "086",
+      "label": "コスプレ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "076",
+      "label": "体操着",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "088",
+      "label": "ブルマ",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "094",
+      "label": "レオタード",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "450",
+      "label": "少年コミック",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "171",
+      "label": "黒髪",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "167",
+      "label": "ロングヘア",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "493",
+      "label": "オメガバース",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "310",
+      "label": "評論",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "248",
+      "label": "インテリ",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "304",
+      "label": "おやじ",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "399",
+      "label": "青年",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "009",
+      "label": "ミリタリー",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "472",
+      "label": "ガチムチ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "181",
+      "label": "筋肉",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "060",
+      "label": "女性視点",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "107",
+      "label": "ガーター",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "075",
+      "label": "セーラー服",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "431",
+      "label": "ドット",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "034",
+      "label": "戦場",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "509",
+      "label": "3D作品",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "029",
+      "label": "魔法",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "081",
+      "label": "軍服",
+      "category": "",
+      "source": "https://www.dlsite.com/home/"
+    },
+    {
+      "kind": "genre",
+      "code": "052",
+      "label": "燃え",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "510",
+      "label": "ツクール",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "174",
+      "label": "ツインテール",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "272",
+      "label": "ヤクザ/裏社会",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "239",
+      "label": "幽霊",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "243",
+      "label": "妖怪",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "119",
+      "label": "ゲイ/男同士",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "046",
+      "label": "ハーレム",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "187",
+      "label": "ツルペタ",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "255",
+      "label": "メガネ",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "003",
+      "label": "屋外",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "022",
+      "label": "サスペンス",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "026",
+      "label": "オカルト",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "301",
+      "label": "電車",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "298",
+      "label": "ミステリー",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "213",
+      "label": "母親",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "156",
+      "label": "男性受け",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "256",
+      "label": "首輪/鎖/拘束具",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "219",
+      "label": "人妻",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "list",
+      "label": "他のジャンルで探す",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "category",
+      "code": "game",
+      "label": "ゲーム",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "category",
+      "code": "movie",
+      "label": "動画",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "category",
+      "code": "audio",
+      "label": "ボイス・ASMR",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "category",
+      "code": "comic",
+      "label": "マンガ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "category",
+      "code": "illust",
+      "label": "CG・イラスト",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "category",
+      "code": "tool",
+      "label": "ツール/アクセサリ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "311",
+      "label": "おさわり",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "444",
+      "label": "時間停止",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "661",
+      "label": "常識改変",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "006",
+      "label": "退廃/背徳/インモラル",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "157",
+      "label": "トランス/暗示",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "326",
+      "label": "精神支配",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "143",
+      "label": "露出",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "312",
+      "label": "きせかえ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "145",
+      "label": "青姦",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "121",
+      "label": "回し",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "113",
+      "label": "合意なし",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "149",
+      "label": "羞恥/恥辱",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "128",
+      "label": "中出し",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "533",
+      "label": "戦闘エロ",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "324",
+      "label": "異種えっち",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "114",
+      "label": "命令/無理矢理",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "129",
+      "label": "妊娠/孕ませ (4146)",
+      "category": "",
+      "source": "https://www.dlsite.com/books/"
+    },
+    {
+      "kind": "genre",
+      "code": "134",
+      "label": "屈辱",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "648",
+      "label": "淫紋",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "164",
+      "label": "機械責め",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "647",
+      "label": "膨乳",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "190",
+      "label": "フタナリ (3147)",
+      "category": "",
+      "source": "https://www.dlsite.com/books/"
+    },
+    {
+      "kind": "genre",
+      "code": "066",
+      "label": "マニアック/変態",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "135",
+      "label": "オナニー",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "524",
+      "label": "オホ声",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "641",
+      "label": "ゲップ",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "526",
+      "label": "快楽堕ち",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "139",
+      "label": "秘密さわさわ",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "160",
+      "label": "アナル",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "175",
+      "label": "ネコミミ",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "412",
+      "label": "外国人",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "409",
+      "label": "芸能人/アイドル/モデル",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "170",
+      "label": "金髪",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "317",
+      "label": "人外娘/モンスター娘",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "123",
+      "label": "和姦",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "323",
+      "label": "アヘ顔",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "504",
+      "label": "おねショタ",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "534",
+      "label": "ショタおね",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "302",
+      "label": "寝取り",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "191",
+      "label": "巨根",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "099",
+      "label": "バニーガール",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "116",
+      "label": "複数プレイ/乱交",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "448",
+      "label": "色仕掛け",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "536",
+      "label": "女性優位",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "115",
+      "label": "逆レ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "048",
+      "label": "寝取られ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "529",
+      "label": "寝取らせ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "501",
+      "label": "潮吹き",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "069",
+      "label": "汁/液大量",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "122",
+      "label": "パイズリ",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "126",
+      "label": "ぶっかけ",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "073",
+      "label": "アニメ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "071",
+      "label": "断面図",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "049",
+      "label": "着衣",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "083",
+      "label": "パンツ",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "035",
+      "label": "おもらし",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "159",
+      "label": "放尿/おしっこ",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "528",
+      "label": "本番なし",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "522",
+      "label": "メス堕ち",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "325",
+      "label": "悪堕ち",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "142",
+      "label": "淫乱",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "321",
+      "label": "褐色/日焼け",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "186",
+      "label": "ぼて腹/妊婦",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "309",
+      "label": "アンソロジー",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "058",
+      "label": "オールハッピー",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "070",
+      "label": "連続絶頂",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "120",
+      "label": "近親もの",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "506",
+      "label": "サキュバス/淫魔",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "642",
+      "label": "感覚遮断",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "495",
+      "label": "すやすやえっち",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "198",
+      "label": "無表情",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "263",
+      "label": "おもちゃ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "527",
+      "label": "クリ責め",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "068",
+      "label": "淫語",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "124",
+      "label": "手コキ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "138",
+      "label": "フェラチオ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "530",
+      "label": "逆NTR",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "447",
+      "label": "風俗/ソープ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "488",
+      "label": "口内射精",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "130",
+      "label": "母乳",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "292",
+      "label": "クール受け",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "125",
+      "label": "足コキ",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "152",
+      "label": "焦らし",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "523",
+      "label": "乳首責め",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "541",
+      "label": "獣人",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "514",
+      "label": "オナサポ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "489",
+      "label": "ごっくん/食ザー",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "440",
+      "label": "浮気",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "499",
+      "label": "クンニ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "473",
+      "label": "太め/デブ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "193",
+      "label": "処女",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "154",
+      "label": "超ひどい",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "162",
+      "label": "触手",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "118",
+      "label": "レズ/女同士 (4824)",
+      "category": "",
+      "source": "https://www.dlsite.com/books/"
+    },
+    {
+      "kind": "genre",
+      "code": "315",
+      "label": "実姉",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "279",
+      "label": "年下攻め",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "136",
+      "label": "SM",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "017",
+      "label": "歴史/時代物 (45)",
+      "category": "",
+      "source": "https://www.dlsite.com/soft/"
+    },
+    {
+      "kind": "genre",
+      "code": "140",
+      "label": "しつけ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "532",
+      "label": "逆アナル",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "427",
+      "label": "王子様/王子系",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "487",
+      "label": "イラマチオ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "411",
+      "label": "体育会系/スポーツ選手",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "525",
+      "label": "ざぁ～こ♡",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "405",
+      "label": "レスラー/格闘家",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "484",
+      "label": "腹パン",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "178",
+      "label": "スレンダー",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "226",
+      "label": "女教師",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "196",
+      "label": "方言",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "179",
+      "label": "ムチムチ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "235",
+      "label": "エルフ/妖精",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "188",
+      "label": "パイパン",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "132",
+      "label": "出産",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "653",
+      "label": "両片思い",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "059",
+      "label": "ツンデレ",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "147",
+      "label": "下僕",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "161",
+      "label": "9スカトロ",
+      "category": "",
+      "source": "https://www.dlsite.com/maniax/"
+    },
+    {
+      "kind": "genre",
+      "code": "303",
+      "label": "男の娘",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "652",
+      "label": "溺愛",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "535",
+      "label": "Dom/Subユニバース",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "151",
+      "label": "閉じ込め",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "464",
+      "label": "スパンキング",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "232",
+      "label": "OL",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "318",
+      "label": "社長",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "185",
+      "label": "乳首/乳輪",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "437",
+      "label": "初体験",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "266",
+      "label": "ローション",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "656",
+      "label": "メスお兄さん",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "521",
+      "label": "執着攻め",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "520",
+      "label": "悪役令嬢",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "265",
+      "label": "薬物",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "091",
+      "label": "着物/和服",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "413",
+      "label": "ヤリチン/プレイボーイ",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "177",
+      "label": "長身",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "223",
+      "label": "双子",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "024",
+      "label": "バイオレンス",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "189",
+      "label": "陰毛/腋毛",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "651",
+      "label": "敬語",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "027",
+      "label": "ティーンズラブ",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "002",
+      "label": "オフィス/職場",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "519",
+      "label": "異世界転生",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "192",
+      "label": "童貞",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "654",
+      "label": "寝バック",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "649",
+      "label": "喘ぎ真似",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "257",
+      "label": "道具/異物",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "133",
+      "label": "産卵",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "537",
+      "label": "雄っぱい",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "540",
+      "label": "赤ちゃんプレイ",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "137",
+      "label": "緊縛",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "274",
+      "label": "兄",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "112",
+      "label": "ノーマルプレイ",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "genre",
+      "code": "230",
+      "label": "サラリーマン",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "650",
+      "label": "実兄",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "422",
+      "label": "俺様",
+      "category": "",
+      "source": "https://www.dlsite.com/girls/"
+    },
+    {
+      "kind": "category",
+      "code": "novel",
+      "label": "ノベル",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "category",
+      "code": "music",
+      "label": "音楽",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "type",
+      "code": "TOL",
+      "label": "ツール/アクセサリ",
+      "category": "tool",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "092",
+      "label": "エプロン",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "080",
+      "label": "巫女",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "111",
+      "label": "女装",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "227",
+      "label": "教師",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "type",
+      "code": "TBL",
+      "label": "テーブル",
+      "category": "",
+      "source": "https://www.dlsite.com/soft/"
+    },
+    {
+      "kind": "genre",
+      "code": "491",
+      "label": "女性向け (46)",
+      "category": "",
+      "source": "https://www.dlsite.com/soft/"
+    },
+    {
+      "kind": "type",
+      "code": "ETC",
+      "label": "その他ゲーム",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "221",
+      "label": "既婚者",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "166",
+      "label": "ショートカット",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "104",
+      "label": "スクール水着",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "216",
+      "label": "義母",
+      "category": "",
+      "source": "https://www.dlsite.com/pro/"
+    },
+    {
+      "kind": "genre",
+      "code": "278",
+      "label": "健気受け",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "635",
+      "label": "カントボーイ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "282",
+      "label": "強気受け",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "658",
+      "label": "受け優位",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "047",
+      "label": "やおい",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "289",
+      "label": "誘い受け",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "270",
+      "label": "下克上",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "478",
+      "label": "短髪",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "646",
+      "label": "亀頭責め",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "657",
+      "label": "結腸責め",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "262",
+      "label": "ムチ/縄/蝋燭",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "251",
+      "label": "けもの/獣化",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "462",
+      "label": "ノンケ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "461",
+      "label": "尿道",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "465",
+      "label": "モブおじさん",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "290",
+      "label": "クール攻め",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "033",
+      "label": "耽美",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "127",
+      "label": "顔射",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "275",
+      "label": "弟",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "319",
+      "label": "医者",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "401",
+      "label": "ガテン系",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "117",
+      "label": "放置プレイ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "286",
+      "label": "やんちゃ受け",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "271",
+      "label": "リバ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "105",
+      "label": "スーツ",
+      "category": "",
+      "source": "https://www.dlsite.com/bl/"
+    },
+    {
+      "kind": "genre",
+      "code": "414",
+      "label": "ゾンビ",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "424",
+      "label": "上司",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "486",
+      "label": "未亡人",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "098",
+      "label": "ウェイトレス",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "type",
+      "code": "QIZ",
+      "label": "クイズ",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "308",
+      "label": "料理/グルメ",
+      "category": "",
+      "source": "https://www.dlsite.com/app/"
+    },
+    {
+      "kind": "genre",
+      "code": "090",
+      "label": "ミニスカ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "type",
+      "code": "IMT",
+      "label": "画像素材",
+      "category": "tool",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "type",
+      "code": "AMT",
+      "label": "音素材",
+      "category": "tool",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "153",
+      "label": "くすぐり",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "640",
+      "label": "RPGBakin",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "588",
+      "label": "素材集",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "443",
+      "label": "憑依",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "419",
+      "label": "不良/ヤンキー",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "606",
+      "label": "法律",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "234",
+      "label": "女王様/お姫様",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "505",
+      "label": "くノ一",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "062",
+      "label": "脚",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "085",
+      "label": "ゴスロリ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "082",
+      "label": "下着",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "101",
+      "label": "ニーソックス",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "194",
+      "label": "巨大化",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "268",
+      "label": "姉妹",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "215",
+      "label": "娘",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "155",
+      "label": "盗撮",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "516",
+      "label": "TRPGシナリオ",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "517",
+      "label": "TRPGリプレイ集",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "518",
+      "label": "TRPGルールブック",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    },
+    {
+      "kind": "genre",
+      "code": "644",
+      "label": "BSS",
+      "category": "",
+      "source": "https://www.dlsite.com/ai/"
+    }
+  ]
+}

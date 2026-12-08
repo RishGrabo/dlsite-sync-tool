@@ -1,0 +1,92 @@
+{
+  "manifest_version": 3,
+  "name": "DLsite同步三站收录标记多用途工具",
+  "version": "2.5.0",
+  "minimum_chrome_version": "120",
+  "description": "DLsite 单按钮标记，同作品类型与语言版本联动完成、封面作品库、Bangumi / ASMR.one 导入与自定义外观。",
+  "permissions": [
+    "storage",
+    "alarms",
+    "offscreen",
+    "unlimitedStorage",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://*.dlsite.com/*",
+    "https://bgm.tv/*",
+    "https://bangumi.tv/*",
+    "https://chii.in/*",
+    "https://asmr.one/*",
+    "https://www.asmr.one/*",
+    "https://api.bgm.tv/*",
+    "https://api.github.com/*",
+    "https://github.com/*",
+    "https://release-assets.githubusercontent.com/*",
+    "https://objects.githubusercontent.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "DLsite同步三站收录标记多用途工具",
+    "default_popup": "manager.html?view=popup",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "options_page": "manager.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://dlsite.com/*",
+        "https://*.dlsite.com/*"
+      ],
+      "js": [
+        "shared.js",
+        "parser.js",
+        "session.js",
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://bgm.tv/*",
+        "https://bangumi.tv/*",
+        "https://chii.in/*"
+      ],
+      "js": [
+        "shared.js",
+        "parser.js",
+        "session.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://asmr.one/*",
+        "https://www.asmr.one/*"
+      ],
+      "js": [
+        "shared.js",
+        "asmr-bridge.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; img-src 'self' data: blob: https://*.dlsite.jp https://*.dlsite.com; connect-src 'self' data: https://*.dlsite.com https://bgm.tv https://bangumi.tv https://chii.in https://api.bgm.tv https://api.github.com https://github.com https://release-assets.githubusercontent.com https://objects.githubusercontent.com"
+  }
+}
